@@ -1,0 +1,29 @@
+================================================================================
+PROYECTO: ANÁLISIS DE ESPECIALIDADES Y CONSULTAS - HOSPITAL BOYACÁ
+================================================================================
+ 
+DESCRIPCIÓN:
+Este proyecto Python genera gráficas y análisis sobre las especialidades 
+médicas y consultas realizadas en un hospital de Boyacá.
+ 
+FUNCIONALIDAD PRINCIPAL:
+- Mostrar cantidad de especialidades disponibles
+- Mostrar cantidad de consultas por especialidad
+- Generar gráficas visuales con matplotlib/plotly
+- Análisis de datos desde archivo CSV o base de datos
+ 
+================================================================================
+REQUISITOS:
+================================================================================
+ 
+Python 3.7+
+ 
+Dependencias:
+- pandas
+- matplotlib
+- plotly (opcional, para gráficas interactivas)
+- numpy
+ 
+Instalar dependencias:
+pip install pandas matplotlib plotly numpy
+ 
